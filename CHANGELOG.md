@@ -1,5 +1,15 @@
 # schemata-validator
 
+## 0.5.0
+
+### Minor changes
+
+- add support for Yarn (#229) ([`5771351`](https://github.com/webdevbynight/schemata-validator/commit/57713511c720298aa94d88bb5d6759f44444394b))
+
+---
+
+**Full changelog:** [`v0.4.1...v0.5.0`](https://github.com/webdevbynight/schemata-validator/compare/v0.4.1...v0.5.0)
+
 ## 0.4.1
 
 ### Patch changes
