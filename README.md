@@ -57,7 +57,7 @@ Specifies which folders or files to be sent to validation. When omitted, all fil
 
 ##### exclude
 
-Type: `array`
+Type: `array`  
 CLI arguments: `-e <space-separated list of paths>`, `--exclude <space-separated list of paths>`
 
 Lists strings to match in paths to skip. When omitted, all files specified by `files` options if defined (all files otherwise) are validated (skipping the `node_modules` folder).
@@ -65,7 +65,7 @@ Lists strings to match in paths to skip. When omitted, all files specified by `f
 ##### dryRun
 
 Type: `boolean`  
-Default: `false`
+Default: `false`  
 CLI arguments: `-d`, `--dry-run`
 
 Bypasses the validation (for usage while building CI).
