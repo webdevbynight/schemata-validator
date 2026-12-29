@@ -20,6 +20,11 @@ Install package for Node.js:
 ```
 pnpm add --save-dev schemata-validator
 ```
+You can also install it using `yarn`:
+
+```
+yarn add --dev schemata-validator
+```
 You can also install it using `npm`:
 
 ```
