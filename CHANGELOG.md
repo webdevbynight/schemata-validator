@@ -1,5 +1,15 @@
 # schemata-validator
 
+## 0.5.1
+
+### Patch changes
+
+- better parse CLI options (#243) ([`52ea00c`](https://github.com/webdevbynight/schemata-validator/commit/52ea00c5e776c2a2bd0e8777a06f6334c0fd5bf8))
+
+---
+
+**Full changelog:** [`v0.5.0...v0.5.1`](https://github.com/webdevbynight/schemata-validator/compare/v0.5.0...v0.5.1)
+
 ## 0.5.0
 
 ### Minor changes
