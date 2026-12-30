@@ -1,6 +1,6 @@
 import type { SchemataValidatorOptions } from "../../../src/types.js";
 
-export const mockedArgs: { args: string[]; expected: SchemataValidatorOptions }[] = [
+export const mockedValidCliOptions: { args: string[]; expected: SchemataValidatorOptions }[] = [
   {
     args: [],
     expected: {}
